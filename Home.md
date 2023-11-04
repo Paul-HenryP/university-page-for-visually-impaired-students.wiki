@@ -9,5 +9,5 @@ Aleksei
 
 Tööjaotus:
  
-Eesmärk: 
+Eesmärk: Tagada vaegnägijatest üliõpilastele parem juurdepääs vajalikule teabele.
 
