@@ -16,4 +16,5 @@ Viited:
 2. https://www.google.com/url?sa=i&url=https%3A%2F%2Fshop.ut.ee%2F&psig=AOvVaw18mfSY0YJFi_FI2CVS9Axj&ust=1699525903578000&source=images&cd=vfe&opi=89978449&ved=0CBQQjhxqFwoTCNiv1b-ZtIIDFQAAAAAdAAAAABAE - TÜ logo
 3. https://getemoji.com/assets/#travel-places
 4. https://fontawesome.com/
+5. script.js - Jan Markus Salum
 
