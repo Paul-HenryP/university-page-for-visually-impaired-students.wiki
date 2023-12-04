@@ -17,4 +17,5 @@ Viited:
 3. https://getemoji.com/assets/#travel-places
 4. https://fontawesome.com/
 5. script.js - Jan Markus Salum
+6. https://ut-stiiliraamat.voog.com/pohielemendid/logo - TÜ svg logo
 
