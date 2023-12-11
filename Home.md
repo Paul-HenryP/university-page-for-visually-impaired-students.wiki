@@ -17,6 +17,7 @@ Projekti lokaalseks käivitamiseks järgige neid samme:
 1. Kloonige repositoorium GitHubist.
 2. Avage kloonitud kaustas mistahes `.html` fail veebibrauseris.
 
+Projekti veebis vaatamiseks külastage [https://kodu.ut.ee/~janmar6/](https://kodu.ut.ee/~janmar6/).
 
 ## Tiim
 ### Tiimi Liikmed
@@ -25,7 +26,13 @@ Projekti lokaalseks käivitamiseks järgige neid samme:
 - Aleksei
 
 ### Tööjaotus
+Projekti arenduse rollid jaotusid järgnevalt:
 
+- **Paul-Henry Paltmann**: Veebilehe algstruktuuri loomine, Tartu Ülikooli lehe arendus, projektijuhtimine ja GitHubi lehe haldus.
+- **Jan Markus Salum**: Kodulehe ja sellega seonduva JavaScripti arendus, projekti veebiserverisse üleslaadimine ja vahearuanne esitamine.
+- **Aleksei**: Seadete ja tagasiside lehtede arendus, üldine JavaScript ja projekti dokumentatsiooni koostamine.
+
+Iga tiimiliige aitas kaasa projekti erinevatele aspektidele, garanteerides, et vajalikud funktsioonid ja lehed valmiksid õigeaegselt ja vastaksid projekti eesmärkidele.
 
 ## Kasutatud Allikad
 - [W3Schools CSS How-to](https://www.w3schools.com/css/css_howto.asp) - CSS faili ühendamine HTML'iga
