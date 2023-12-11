@@ -28,9 +28,8 @@ Projekti lokaalseks käivitamiseks järgige neid samme:
 
 
 ## Kasutatud Allikad
-- [W3Schools CSS How-to](https://www.w3schools.com/css/css_howto.asp)
-- [Tartu Ülikooli Logo](https://shop.ut.ee/)
+- [W3Schools CSS How-to](https://www.w3schools.com/css/css_howto.asp) - CSS faili ühendamine HTML'iga
+- [TÜ logo 1](https://shop.ut.ee/), [TÜ logo 2](https://ut-stiiliraamat.voog.com/pohielemendid/logo) - TÜ logod
 - [Get Emoji](https://getemoji.com/assets/#travel-places)
 - [FontAwesome](https://fontawesome.com/)
-- [TÜ Stiiliraamat](https://ut-stiiliraamat.voog.com/pohielemendid/logo)
 
