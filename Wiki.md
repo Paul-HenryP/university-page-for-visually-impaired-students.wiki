@@ -39,4 +39,7 @@ Iga tiimiliige aitas kaasa projekti erinevatele aspektidele, garanteerides, et v
 - [TÜ logo 1](https://shop.ut.ee/), [TÜ logo 2](https://ut-stiiliraamat.voog.com/pohielemendid/logo) - TÜ logod
 - [Get Emoji](https://getemoji.com/assets/#travel-places)
 - [FontAwesome](https://fontawesome.com/)
-
+- [JS-Dark Mode](https://medium.com/free-code-camp/how-i-added-dark-mode-to-my-website-33611d246425)
+- [JS-Dark Mode 2](https://plainenglish.io/blog/build-a-dark-mode-toggle-with-javascript-and-localstorage)
+- [JS-Modal](https://www.freecodecamp.org/news/how-to-build-a-modal-with-javascript/)
+- [JS-Scroll to top button](https://dev.to/michaelburrows/how-to-create-a-scroll-to-top-button-with-javascript-1lg0)
