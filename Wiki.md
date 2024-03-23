@@ -10,7 +10,7 @@ Meie veebileht koosneb neljast peamisest lehest:
 1. **Koduleht**: Üliõpilastele kiire juurdepääsu võimaldamine kohandatud ja tihti külastatavatele ressurssidele.
 2. **Tartu Ülikooli (TÜ) leht**: TÜ-ga seotud olulise info kogumispunkt, kaasa arvatud uudised ja sündmused.
 3. **Seadete leht**: Veebilehe isikupärastamise funktsioonid, näiteks hele/tume režiimi valimine, teksti suuruse muutmine.
-4. **Tagasiside leht**: Kasutajatel on võimalus jätta tagasisidet lehe parendamiseks.
+4. **Tagasiside leht**: Kasutajatel on võimalus jätta tagasisidet lehe parandamiseks.
 
 ## Paigaldamine ja Seadistamine
 Projekti lokaalseks käivitamiseks järgige neid samme:
